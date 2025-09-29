@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comment</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <div class="h-screen w-screen bg-slate-300 p-8 flex flex-col">
+        <span class="text-xl mt-4">Upload Profile Picture</span>
+        <input type="file" id="user-file" accept="image/*" class="mt-2 mb-8">
+        <span class="text-xl">Name</span>
+        <input class="h-12 w-full border-black border-2 rounded-xl mt-2 mb-8 p-4" id="user-name" type="text">
+
+        <span class="text-xl">Comment</span>
+        <textarea class="h-40 border-black border-2 rounded-xl mt-2 p-4" id="user-comment"></textarea>
+
+
+
+        <button onclick="commentSubmit()" class="w-full rounded-xl mt-2 h-12 bg-blue-800 text-white text-xl mb-6">
+            Submit
+        </button>
+
+        <span class="text-xl mb-2">Comments</span>
+        <div id="comments-container" class="flex flex-col space-y-4"></div>
+    </div>
+</body>
+
+</html>
